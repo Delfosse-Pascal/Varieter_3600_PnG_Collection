@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+  <title>Le site de Pascal Delfosse - Artiste Contemporain</title>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+                          
+<!-- Lier le menu social -->
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+  <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+
+<!-- menu social --> 
+  <nav class="social-menu">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+      
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+    </ul> 
+  </nav>
+
+<!-- Lier le fichier JavaScript du menu -->
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    
+</head>
+
+<body>
+
+<!-- Le menu sera injecté ici -->
+<header></header>
+    <!-- Bouton Accueil -->
+    <div class="home-button">
+        <a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html"><img src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/home.gif" width="60" height="60" alt="Accueil"></a>
+    </div>
+
+ 
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+        
+        .pagination {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px 0;
+            background: rgba(255,255,255,0.8);
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .pagination a {
+            display: inline-block;
+            margin: 0 5px;
+            padding: 8px 15px;
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            color: #333;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .pagination a:hover {
+            background-color: #4a6fa5;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .gallery-container {
+            max-width: 95%;
+            margin: 0 auto;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 25px;
+            padding: 15px;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: fit-content;
+            animation: fadeIn 0.5s ease forwards;
+            opacity: 0;
+        }
+        
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+        
+        .gallery-item img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease, filter 0.3s ease;
+            border-radius: 6px;
+        }
+        
+        /* Effets variés au survol */
+        .gallery-item:nth-child(6n+1):hover img {
+            transform: scale(1.05) rotate(2deg);
+            filter: sepia(0.3);
+        }
+        
+        .gallery-item:nth-child(6n+2):hover img {
+            transform: scale(1.08);
+            filter: brightness(1.05);
+        }
+        
+        .gallery-item:nth-child(6n+3):hover img {
+            transform: scale(1.06) rotate(-1deg);
+            filter: saturate(1.2);
+        }
+        
+        .gallery-item:nth-child(6n+4):hover img {
+            transform: scale(1.07) perspective(1000px) rotateX(5deg);
+        }
+        
+        .gallery-item:nth-child(6n+5):hover img {
+            transform: scale(1.05) rotate(0.5deg);
+            filter: contrast(1.1);
+        }
+        
+        .gallery-item:nth-child(6n+6):hover img {
+            transform: scale(1.06) rotate(-0.5deg);
+            filter: hue-rotate(5deg);
+        }
+        
+        .home-button {
+            display: block;
+            margin: 30px auto;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .home-button:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+    </style>
+</head>
+
+
+
+
+<!-- Menu + Pagination compacte en 2 lignes -->
+
+<div style="margin:0; padding:5px 0 8px; background:rgba(255,255,255,0.95); box-shadow:0 2px 4px rgba(0,0,0,0.1);">
+    <!-- Ligne 01-30 -->
+    <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:2px; margin:0 auto 3px auto; max-width:98%;">
+        <script>
+            for(let i=1;i<=30;i++) {
+                document.write(`
+                <a href="${String(i).padStart(2,'0')}.html"
+                   style="display:inline-block; padding:3px 7px; margin:0;
+                          background:#f5f5f5; border:1px solid #e0e0e0; border-radius:10px;
+                          color:#444; text-decoration:none; font-size:12px; font-weight:bold;
+                          transition:all 0.15s ease;"
+                   onmouseover="this.style.background='#3a5f8a';this.style.color='white';this.style.borderColor='#3a5f8a'"
+                   onmouseout="this.style.background='#f5f5f5';this.style.color='#444';this.style.borderColor='#e0e0e0'">
+                   ${String(i).padStart(2,'0')}
+                </a>`);
+            }
+        </script>
+    </div>
+    
+    <!-- Ligne 31-60 -->
+    <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:2px; margin:0 auto; max-width:98%;">
+        <script>
+            for(let i=31;i<=60;i++) {
+                document.write(`
+                <a href="${String(i).padStart(2,'0')}.html"
+                   style="display:inline-block; padding:3px 7px; margin:0;
+                          background:#f5f5f5; border:1px solid #e0e0e0; border-radius:10px;
+                          color:#444; text-decoration:none; font-size:12px; font-weight:bold;
+                          transition:all 0.15s ease;"
+                   onmouseover="this.style.background='#3a5f8a';this.style.color='white';this.style.borderColor='#3a5f8a'"
+                   onmouseout="this.style.background='#f5f5f5';this.style.color='#444';this.style.borderColor='#e0e0e0'">
+                   ${String(i).padStart(2,'0')}
+                </a>`);
+            }
+        </script>
+    </div>
+</div>
+
+    <!-- Galerie d'images -->
+    <div class="gallery-container">
+        <div class="gallery">
+            <script>
+                // Génération dynamique des images avec des effets aléatoires
+                for (let i = 1; i <= 60; i++) {
+                    const imgNum = String(i).padStart(2, '0');
+                    const delay = (i * 0.05).toFixed(2);
+                    document.write(`
+                        <div class="gallery-item" style="animation-delay: ${delay}s">
+                            <img src="37/${imgNum}.png" alt="Œuvre d'art ${i}">
+                        </div>
+                    `);
+                }
+            </script>
+        </div>
+    </div>
+
+
+
+    <script>
+        // Animation supplémentaire au chargement
+        document.addEventListener('DOMContentLoaded', function() {
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach(item => {
+                // Ajoute un délai aléatoire pour un effet plus dynamique
+                const randomDelay = Math.random() * 0.5;
+                item.style.animationDelay = `${randomDelay}s`;
+                
+                // Effet au clic (pour mobile)
+                item.addEventListener('click', function() {
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 300);
+                });
+            });
+        });
+    </script>
+    
+    	<p>&nbsp;</p>
+
+
+
+<!-- Lecture aleatoire de fond de pages -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+const images = [
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/01fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/02fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/03fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/04fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/05fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/06fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/07fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/08fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/09fond.jpg")',
+'url("https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/fond/10fond.jpg")',
+
+];
+function changeBackground() {
+const randomIndex = Math.floor(Math.random() * images.length);
+document.body.style.backgroundImage = images[randomIndex];
+}
+changeBackground(); // Changer l'image de fond au chargement
+setInterval(changeBackground, 3000); // Changer l'image de fond toutes les 15 secondes
+});
+</script>
+ 
+ 
+</body>
+</html>
